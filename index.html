@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sayat Nova website concept</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Concept redesign for Sayat Nova, the Armenian restaurant at 157 East Ohio Street in Streeterville, Chicago. Not the restaurant's live site.">
+<meta name="theme-color" content="#15100c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Gloock&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main" id="skip-link">Skip to content</a>
+
+<!-- ================= CONCEPT NOTE (remove at launch) ================= -->
+<div class="concept-note" role="note" aria-label="About this page">
+  <div class="wrap">
+    <p>Concept by Jason Kemp. Not the business's live site. Nothing here books or charges.</p>
+    <button type="button" class="concept-btn" id="about-open" aria-haspopup="dialog">About this concept</button>
+  </div>
+</div>
+
+<!-- ================= HEADER ================= -->
+<header class="site-head" id="site-head">
+  <div class="wrap">
+    <a class="wordmark" href="#home" aria-label="Sayat Nova, home">
+      <b>Sayat Nova</b>
+      <small>Armenian restaurant · since 1970</small>
+    </a>
+    <p class="status status--head" data-open-status="short">Wed to Sun, 4 to 9 PM</p>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#menu" data-nav="menu">Menu</a></li>
+        <li><a href="#reserve" data-nav="reserve">Reserve</a></li>
+        <li><a href="#events" data-nav="events">Private events</a></li>
+        <li><a href="#story" data-nav="story">Story</a></li>
+        <li><a href="#visit" data-nav="visit">Visit</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--small head-cta" href="#reserve">Reserve a table</a>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<!-- ================= HOME ================= -->
+<section class="page" id="page-home" data-page="home" data-title="Sayat Nova website concept">
+  <div class="hero lantern">
+    <picture class="hero-photo">
+      <source media="(max-width: 820px)" srcset="img/hero-hummus-800.webp" width="900" height="866">
+      <img src="img/hero-hummus.webp" width="1600" height="949" alt="A plate of hummus swirled with olive oil and herbs on a dark wood table" fetchpriority="high">
+    </picture>
+    <div class="wrap hero-inner">
+      <p class="eyebrow">Streeterville · 157 East Ohio Street</p>
+      <h1 tabindex="-1">Armenian cooking under the lanterns, since 1970.</h1>
+      <p class="lede">Kebabs off the grill, mezza for the whole table, and a booth a few steps from Michigan Avenue. Dinner Wednesday to Sunday, 4 to 9 PM.</p>
+      <p class="status" data-open-status="long">Dinner Wednesday to Sunday, 4 to 9 PM</p>
+    </div>
+  </div>
+
+  <div class="wrap planner-wrap">
+    <section class="planner on-plaster" data-planner aria-labelledby="home-planner-title">
+      <div class="planner-head">
+        <h2 id="home-planner-title">Reserve a table</h2>
+        <p>Pick your party, date and time. Tock opens with all three filled in.</p>
+      </div>
+      <div class="planner-fields">
+        <div class="field">
+          <label for="home-party">Party</label>
+          <select id="home-party" data-f="party"></select>
+        </div>
+        <div class="field">
+          <label for="home-date">Date</label>
+          <input type="date" id="home-date" data-f="date">
+        </div>
+        <div class="field">
+          <label for="home-time">Time</label>
+          <select id="home-time" data-f="time"></select>
+        </div>
+        <a class="btn btn--ink" data-f="go" href="https://www.exploretock.com/sayatnova" target="_blank" rel="noopener">Find a table on Tock</a>
+      </div>
+      <div class="planner-msg" data-f="msg" role="status" aria-live="polite"></div>
+      <p class="fine">This button is real. It opens Sayat Nova's page on Tock in a new tab. Open tables and the booking itself stay on Tock.</p>
+    </section>
+  </div>
+
+  <section class="band" aria-labelledby="h-table">
+    <div class="wrap">
+      <div class="band-head">
+        <p class="eyebrow">From the menu</p>
+        <h2 id="h-table">Order for the table.</h2>
+        <p>The kitchen's rule is that dishes are meant to be shared. Grilled meats are the specialty, vegetarian options are plentiful, and everything is made from scratch.</p>
+      </div>
+      <ul class="dishes">
+        <li class="dish">
+          <figure class="arch"><img src="img/mezza-trio.webp" width="1100" height="733" loading="lazy" alt="Three small plates in one dish: pickled red cabbage, taboule with a lemon wedge, and pickled vegetables"></figure>
+          <div class="dish-text">
+            <h3>Mezza sampler <span class="price">18</span></h3>
+            <p>Choose 3 of 11. Shown here: red cabbage, taboule and tourshee.</p>
+          </div>
+        </li>
+        <li class="dish">
+          <figure class="arch"><img src="img/kebabs.webp" width="450" height="300" loading="lazy" alt="Grilled shrimp, chicken and beef kebab pieces over rice pilaf"></figure>
+          <div class="dish-text">
+            <h3>Kebabs <span class="price">22 to 30</span></h3>
+            <p>Beef, shish, chicken, lulla or shrimp. Served with rice pilaf.</p>
+          </div>
+        </li>
+        <li class="dish">
+          <figure class="arch"><img src="img/lamb-chops.webp" width="1100" height="624" loading="lazy" alt="Three grilled lamb chops on a dark wood board with chopped herbs"></figure>
+          <div class="dish-text">
+            <h3>Lamb chops <span class="price">55</span></h3>
+            <p>Colorado grass fed. Served with rice pilaf.</p>
+          </div>
+        </li>
+        <li class="dish">
+          <figure class="arch"><img src="img/boereg.webp" width="1000" height="667" loading="lazy" alt="Golden philo pastry triangles stacked on a patterned plate"></figure>
+          <div class="dish-text">
+            <h3>Boereg <span class="price">11</span></h3>
+            <p>Two philo triangles with cheese and green onion, or cheese and spinach.</p>
+          </div>
+        </li>
+      </ul>
+      <p class="band-foot"><a class="link" href="#menu">See the full menu with prices</a></p>
+    </div>
+  </section>
+
+  <section class="paper-band on-plaster" aria-labelledby="h-sampler">
+    <div class="wrap sampler">
+      <div class="sampler-lead">
+        <p class="eyebrow">Mezza sampler</p>
+        <h2 id="h-sampler">Choose 3 for 18.</h2>
+        <p>Eleven small plates to pick from, hot and chilled. A good first order if Armenian food is new to you.</p>
+        <a class="btn btn--ink" href="#menu">See the full menu</a>
+      </div>
+      <ul class="sampler-list" aria-label="Mezza sampler choices">
+        <li>Hummus</li>
+        <li>Baba gannouj</li>
+        <li>Labneh</li>
+        <li>Armenian spinach</li>
+        <li>Plaki</li>
+        <li>Taboule</li>
+        <li>Jajic</li>
+        <li>Sarma</li>
+        <li>Yalanchi sarma</li>
+        <li>Red cabbage</li>
+        <li>Tourshee</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="h-room">
+    <div class="wrap room">
+      <figure class="arch arch--wide"><img src="img/room.webp" width="646" height="450" loading="lazy" alt="The dining room: curved booths set in arched alcoves, with pierced metal lanterns throwing patterned light across the walls"></figure>
+      <div class="room-text">
+        <p class="eyebrow">The room</p>
+        <h2 id="h-room">Booths, arches and lantern light.</h2>
+        <p>An intimate, casual neighborhood restaurant, in its own words. Curved booths sit in arched alcoves, and pierced lanterns throw patterns across the walls.</p>
+        <p>Groups have a lounge and private event space. The show Check, Please! on WTTW featured the restaurant in 2008.</p>
+        <p class="link-row">
+          <a class="link" href="#events">Private events and catering</a>
+          <a class="link" href="https://checkplease.wttw.com/restaurants/sayat-nova" target="_blank" rel="noopener">Sayat Nova on Check, Please!</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band--rule" aria-labelledby="h-find">
+    <div class="wrap">
+      <h2 id="h-find" class="h-small">Find the door</h2>
+      <div class="trio">
+        <div>
+          <h3>Address</h3>
+          <p>157 East Ohio Street<br>Chicago, IL 60611</p>
+          <p><a class="link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sayat+Nova+157+East+Ohio+Street+Chicago+IL+60611" target="_blank" rel="noopener">Get directions</a></p>
+        </div>
+        <div>
+          <h3>Hours</h3>
+          <ul class="hours" data-hours></ul>
+        </div>
+        <div>
+          <h3>Call or order</h3>
+          <p><a class="tel" href="tel:+13126449159">312.644.9159</a></p>
+          <p>Pickup and delivery run through Grubhub.<br><a class="link" href="https://www.grubhub.com/restaurant/sayat-nova-armenian-restaurant-157-e-ohio-st-chicago/3280226" target="_blank" rel="noopener">Order on Grubhub</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- ================= MENU ================= -->
+<section class="page" id="page-menu" data-page="menu" data-title="Menu | Sayat Nova website concept" hidden>
+  <div class="page-head lantern">
+    <div class="wrap">
+      <p class="eyebrow">Dinner · Wednesday to Sunday</p>
+      <h1 tabindex="-1">Menu</h1>
+      <p class="lede">Mezza to share, kebabs off the grill, and the house specialties. Every dish and price, readable on a phone.</p>
+    </div>
+  </div>
+  <div class="paper on-plaster">
+    <div class="wrap">
+      <div class="menu-tools" id="menu-tools">
+        <div class="chips" id="menu-chips" role="group" aria-label="Jump to a section"></div>
+        <div class="filters" role="group" aria-label="Filter dishes">
+          <label class="toggle" for="f-veg"><input type="checkbox" id="f-veg"> <span>Vegetarian</span></label>
+          <label class="toggle" for="f-spicy"><input type="checkbox" id="f-spicy"> <span>Can be made spicy</span></label>
+          <span class="filter-count" id="filter-count" role="status" aria-live="polite"></span>
+        </div>
+      </div>
+      <div id="menu-root"></div>
+      <noscript><p>The menu needs JavaScript to display. Call 312.644.9159 and the restaurant can tell you what is on tonight.</p></noscript>
+      <div class="menu-notes">
+        <p><span class="tag tag--v">V</span> Vegetarian. <span class="tag tag--s">S</span> Can be prepared spicy. <span class="tag tag--r">*</span> Consuming raw or undercooked meats, poultry or seafood may increase your risk of foodborne illness.</p>
+        <p>Tell your server about any food allergies.</p>
+        <p class="source-note">Dishes and prices come from the dinner menu posted on the restaurant's current site, read December 1, 2026. Confirm every price before launch.</p>
+      </div>
+      <p class="menu-cta"><a class="btn btn--ink" href="#reserve">Reserve a table</a> <a class="link" href="https://www.grubhub.com/restaurant/sayat-nova-armenian-restaurant-157-e-ohio-st-chicago/3280226" target="_blank" rel="noopener">Order pickup or delivery on Grubhub</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= RESERVE ================= -->
+<section class="page" id="page-reserve" data-page="reserve" data-title="Reserve | Sayat Nova website concept" hidden>
+  <div class="page-head lantern">
+    <div class="wrap">
+      <p class="eyebrow">Dinner · Wednesday to Sunday, 4 to 9 PM</p>
+      <h1 tabindex="-1">Reserve a table</h1>
+      <p class="lede">Reservations run on Tock. Choose here and Tock opens with your party, date and time already set.</p>
+    </div>
+  </div>
+  <div class="wrap section-pad">
+    <section class="planner planner--page on-plaster" data-planner aria-labelledby="res-planner-title">
+      <div class="planner-head">
+        <h2 id="res-planner-title">Your table</h2>
+        <p>Parties of 1 to 11 book online.</p>
+      </div>
+      <div class="planner-fields">
+        <div class="field">
+          <label for="res-party">Party</label>
+          <select id="res-party" data-f="party"></select>
+        </div>
+        <div class="field">
+          <label for="res-date">Date</label>
+          <input type="date" id="res-date" data-f="date">
+        </div>
+        <div class="field">
+          <label for="res-time">Time</label>
+          <select id="res-time" data-f="time"></select>
+        </div>
+        <a class="btn btn--ink" data-f="go" href="https://www.exploretock.com/sayatnova" target="_blank" rel="noopener">Find a table on Tock</a>
+      </div>
+      <div class="planner-msg" data-f="msg" role="status" aria-live="polite"></div>
+      <p class="fine">This button is real. It opens Sayat Nova's page on Tock in a new tab. Open tables and the booking itself stay on Tock.</p>
+    </section>
+
+    <div class="how">
+      <div>
+        <h2 class="h-small">How it works</h2>
+        <ol class="steps">
+          <li><b>Choose here.</b> Party size, date and time. Closed days are caught before you leave this page.</li>
+          <li><b>Tock opens.</b> It shows the tables that are open around the time you picked.</li>
+          <li><b>Tock confirms.</b> The booking is made and confirmed on Tock, the same system the restaurant uses today.</li>
+        </ol>
+      </div>
+      <div>
+        <h2 class="h-small">12 or more</h2>
+        <p>Online booking stops at 11 guests. For a bigger table, or the lounge and private event space, send a request and the restaurant will get back to you.</p>
+        <p><a class="link" href="#events">Ask about a large party</a></p>
+        <h2 class="h-small h-gap">Rather call?</h2>
+        <p><a class="tel" href="tel:+13126449159">312.644.9159</a></p>
+        <ul class="hours" data-hours></ul>
+      </div>
+    </div>
+    <p class="wired">What is wired in this concept: the Tock link, with your choices passed along. What is not: this page does not see live tables, and it never takes a booking or a card itself.</p>
+  </div>
+</section>
+
+<!-- ================= PRIVATE EVENTS ================= -->
+<section class="page" id="page-events" data-page="events" data-title="Private events | Sayat Nova website concept" hidden>
+  <div class="page-head lantern">
+    <div class="wrap">
+      <p class="eyebrow">Groups · Catering</p>
+      <h1 tabindex="-1">Private events and catering</h1>
+      <p class="lede">A lounge and private event space for groups, and catering from the same kitchen. Tell the restaurant what you have in mind.</p>
+    </div>
+  </div>
+  <div class="wrap section-pad two-col">
+    <div class="col-text">
+      <h2>What to ask for</h2>
+      <ul class="plain-list">
+        <li><b>The lounge and private event space.</b> For a group that wants a room of its own.</li>
+        <li><b>A large table.</b> Parties of 12 or more, above the online booking limit of 11.</li>
+        <li><b>Catering.</b> The restaurant takes catering inquiries. Ask what it can do for your date.</li>
+      </ul>
+      <div class="photo-slot" role="img" aria-label="Photo slot. No photo yet.">
+        <span>Photo slot</span>
+        <b>Lounge and private event space</b>
+        <span>Owner to supply. The current site has photos of this room.</span>
+      </div>
+      <p class="quiet">Room capacity, minimums and catering menus are not listed on the current site, so they are not listed here. They belong on this page once the restaurant confirms them.</p>
+    </div>
+    <div class="col-form">
+      <form class="form panel on-plaster" id="event-form" data-inbox="Event or large party request" novalidate>
+        <h2>Send a request</h2>
+        <p class="demo-flag">Demo form. It saves to a demo inbox in this browser. Nothing is sent to the restaurant.</p>
+        <div class="field">
+          <label for="ev-name">Your name</label>
+          <input type="text" id="ev-name" name="Name" autocomplete="name" required aria-describedby="ev-name-err">
+          <p class="err" id="ev-name-err" hidden>Add your name.</p>
+        </div>
+        <div class="field">
+          <label for="ev-contact">Email or phone</label>
+          <input type="text" id="ev-contact" name="Contact" autocomplete="email" required data-contact aria-describedby="ev-contact-err">
+          <p class="err" id="ev-contact-err" hidden>Add an email address or a phone number so the restaurant can reply.</p>
+        </div>
+        <div class="field">
+          <label for="ev-kind">What is it for</label>
+          <select id="ev-kind" name="Request">
+            <option>Private event in the lounge</option>
+            <option>Large party in the dining room</option>
+            <option>Catering</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="ev-date">Date</label>
+            <input type="date" id="ev-date" name="Date">
+          </div>
+          <div class="field">
+            <label for="ev-guests">Guests</label>
+            <input type="number" id="ev-guests" name="Guests" min="1" max="500" inputmode="numeric">
+          </div>
+        </div>
+        <div class="field">
+          <label for="ev-notes">Anything else</label>
+          <textarea id="ev-notes" name="Notes" rows="4"></textarea>
+        </div>
+        <button type="submit" class="btn btn--ink">Send request</button>
+      </form>
+      <div class="panel on-plaster sent" id="event-sent" tabindex="-1" hidden>
+        <h2>Saved to the demo inbox.</h2>
+        <p>On the live site this would reach the restaurant. In this concept nothing was sent to anyone.</p>
+        <p><a class="link" href="#admin">Open the demo staff inbox</a></p>
+        <button type="button" class="btn btn--ghost-ink" data-reset="event-form">Send another</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STORY ================= -->
+<section class="page" id="page-story" data-page="story" data-title="Story | Sayat Nova website concept" hidden>
+  <div class="page-head lantern">
+    <div class="wrap">
+      <p class="eyebrow">Since 1970</p>
+      <h1 tabindex="-1">Two brothers and an Armenian kitchen</h1>
+      <p class="lede">In 1965, brothers Levon and Arsen Demirdjian set out to open a truly authentic Armenian restaurant in Chicago.</p>
+    </div>
+  </div>
+  <div class="wrap section-pad story">
+    <div class="story-text">
+      <p class="big">Sayat Nova has served Armenian food in Streeterville since 1970. More than five decades on, it is still a family-run room a few steps from the Magnificent Mile.</p>
+      <p>The cooking is built on the grill. Beef, lamb, chicken and shrimp kebabs come with rice pilaf. Around them is a long list of mezza: hummus, baba gannouj, labneh, stuffed grape leaves, boereg and more, all made in house.</p>
+      <p>The bar leans Armenian too. The list has Armenian wines, Armenian beers, and house cocktails made with Armenian brandy and pomegranate wine.</p>
+      <p>In 2008 the WTTW show Check, Please! featured the restaurant. <a class="link" href="https://checkplease.wttw.com/restaurants/sayat-nova" target="_blank" rel="noopener">See the episode page</a></p>
+      <p class="link-row"><a class="btn" href="#reserve">Reserve a table</a> <a class="link" href="#menu">Read the menu</a></p>
+    </div>
+    <div class="story-photos">
+      <figure class="arch arch--tall"><img src="img/trout.webp" width="450" height="675" loading="lazy" alt="A whole trout on a white plate, covered with chopped herbs and three lemon slices"></figure>
+      <figure class="arch arch--tall arch--drop"><img src="img/raw-kibbee.webp" width="450" height="675" loading="lazy" alt="A plate of raw kibbee topped with nuts and herbs, with a glass of ice and a milky white drink behind it"></figure>
+      <figure class="plain-photo"><img src="img/brandy.webp" width="750" height="500" loading="lazy" alt="Two glasses of brandy in front of Ararat brandy bottles on a dark wood bar"></figure>
+    </div>
+  </div>
+  <section class="paper-band on-plaster" aria-labelledby="h-sweet">
+    <div class="wrap sweets">
+      <div>
+        <p class="eyebrow">Something sweet</p>
+        <h2 id="h-sweet">Stay for dessert and Armenian coffee.</h2>
+        <p>Paklava, mahalabeya and knafi are on the menu, with dark Armenian coffee or loose leaf tea.</p>
+        <a class="link" href="#menu">Desserts on the menu</a>
+      </div>
+      <figure class="plain-photo"><img src="img/custard.webp" width="1000" height="667" loading="lazy" alt="A molded white pudding topped with chopped walnuts, with a glass of brandy behind it"></figure>
+      <figure class="plain-photo"><img src="img/knafi.webp" width="450" height="300" loading="lazy" alt="Two rolls of shredded philo pastry on a plate"></figure>
+    </div>
+  </section>
+</section>
+
+<!-- ================= VISIT ================= -->
+<section class="page" id="page-visit" data-page="visit" data-title="Visit | Sayat Nova website concept" hidden>
+  <div class="page-head lantern">
+    <div class="wrap">
+      <p class="eyebrow">Streeterville, Chicago</p>
+      <h1 tabindex="-1">Visit</h1>
+      <p class="lede">157 East Ohio Street, a few steps from Michigan Avenue.</p>
+    </div>
+  </div>
+  <div class="wrap section-pad two-col">
+    <div class="col-text">
+      <div class="facts">
+        <div>
+          <h2 class="h-small">Address</h2>
+          <p>157 East Ohio Street<br>Chicago, IL 60611</p>
+          <p><a class="btn btn--small" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sayat+Nova+157+East+Ohio+Street+Chicago+IL+60611" target="_blank" rel="noopener">Get directions</a></p>
+        </div>
+        <div>
+          <h2 class="h-small">Hours</h2>
+          <ul class="hours" data-hours></ul>
+          <p class="quiet">Holiday hours can differ. Call to check.</p>
+        </div>
+        <div>
+          <h2 class="h-small">Phone</h2>
+          <p><a class="tel" href="tel:+13126449159">312.644.9159</a></p>
+        </div>
+        <div>
+          <h2 class="h-small">Getting here</h2>
+          <p>The Red Line stops at Grand and State, and any Michigan Avenue bus gets you close. Parking is on the street.</p>
+        </div>
+        <div>
+          <h2 class="h-small">Pickup and delivery</h2>
+          <p>Takeout orders run through Grubhub today, for pickup or delivery.</p>
+          <p><a class="link" href="https://www.grubhub.com/restaurant/sayat-nova-armenian-restaurant-157-e-ohio-st-chicago/3280226" target="_blank" rel="noopener">Order on Grubhub</a></p>
+        </div>
+        <div>
+          <h2 class="h-small">Follow</h2>
+          <p><a class="link" href="https://www.instagram.com/sayatnovachicago/" target="_blank" rel="noopener">Instagram: sayatnovachicago</a></p>
+        </div>
+      </div>
+      <figure class="plain-photo side-photo"><img src="img/meatballs.webp" width="450" height="300" loading="lazy" alt="Three meatballs in a creamy yogurt broth, with fresh mint beside the bowl"></figure>
+    </div>
+    <div class="col-form">
+      <form class="form panel on-plaster" id="contact-form" data-inbox="Question" novalidate>
+        <h2>Ask a question</h2>
+        <p class="demo-flag">Demo form. It saves to a demo inbox in this browser. Nothing is sent to the restaurant.</p>
+        <div class="field">
+          <label for="vi-name">Your name</label>
+          <input type="text" id="vi-name" name="Name" autocomplete="name" required aria-describedby="vi-name-err">
+          <p class="err" id="vi-name-err" hidden>Add your name.</p>
+        </div>
+        <div class="field">
+          <label for="vi-contact">Email or phone</label>
+          <input type="text" id="vi-contact" name="Contact" autocomplete="email" required data-contact aria-describedby="vi-contact-err">
+          <p class="err" id="vi-contact-err" hidden>Add an email address or a phone number so the restaurant can reply.</p>
+        </div>
+        <div class="field">
+          <label for="vi-msg">Your question</label>
+          <textarea id="vi-msg" name="Message" rows="5" required aria-describedby="vi-msg-err"></textarea>
+          <p class="err" id="vi-msg-err" hidden>Write your question.</p>
+        </div>
+        <button type="submit" class="btn btn--ink">Send question</button>
+      </form>
+      <div class="panel on-plaster sent" id="contact-sent" tabindex="-1" hidden>
+        <h2>Saved to the demo inbox.</h2>
+        <p>On the live site this would reach the restaurant. In this concept nothing was sent to anyone.</p>
+        <p><a class="link" href="#admin">Open the demo staff inbox</a></p>
+        <button type="button" class="btn btn--ghost-ink" data-reset="contact-form">Send another</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ADMIN (demo staff inbox, not linked from the nav) ================= -->
+<section class="page" id="page-admin" data-page="admin" data-title="Demo staff inbox | Sayat Nova website concept" hidden>
+  <div class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">Demo · staff only on a live site</p>
+      <h1 tabindex="-1">Staff inbox</h1>
+      <p class="lede">Requests and questions from the two forms land here. This is a demo. Entries are stored only in this browser, and no one else can see them.</p>
+    </div>
+  </div>
+  <div class="paper on-plaster">
+    <div class="wrap">
+      <p class="demo-flag">A live site would put this page behind a real staff login and store requests in a database, so the whole team sees the same list.</p>
+      <div class="admin-tools">
+        <button type="button" class="btn btn--ghost-ink btn--small" id="admin-sample">Add two sample requests</button>
+        <button type="button" class="btn btn--ghost-ink btn--small" id="admin-clear">Clear the inbox</button>
+        <span id="admin-count" role="status" aria-live="polite"></span>
+      </div>
+      <div id="admin-list"></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-foot lantern">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="foot-name">Sayat Nova</p>
+      <p>157 East Ohio Street<br>Chicago, IL 60611</p>
+      <p><a class="tel" href="tel:+13126449159">312.644.9159</a></p>
+    </div>
+    <div>
+      <h2 class="h-small">Hours</h2>
+      <p>Wednesday to Sunday<br>4 PM to 9 PM</p>
+      <p>Closed Monday and Tuesday</p>
+    </div>
+    <div>
+      <h2 class="h-small">Go to</h2>
+      <ul class="foot-links">
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#reserve">Reserve</a></li>
+        <li><a href="#events">Private events and catering</a></li>
+        <li><a href="#story">Story</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="h-small">Elsewhere</h2>
+      <ul class="foot-links">
+        <li><a href="https://www.exploretock.com/sayatnova" target="_blank" rel="noopener">Reservations on Tock</a></li>
+        <li><a href="https://www.grubhub.com/restaurant/sayat-nova-armenian-restaurant-157-e-ohio-st-chicago/3280226" target="_blank" rel="noopener">Order on Grubhub</a></li>
+        <li><a href="https://www.instagram.com/sayatnovachicago/" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-note">
+    <p>Concept by Jason Kemp. Not the business's live site. Nothing here books or charges.</p>
+    <p>Food and room photos come from the restaurant's current site, which credits Regan Baroni for photography. They appear in this preview only.</p>
+  </div>
+</footer>
+
+<!-- ================= MOBILE ACTION BAR ================= -->
+<nav class="action-bar" aria-label="Quick actions">
+  <a href="tel:+13126449159">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6.6 2.5h3l1.5 4.6-2 1.6a13 13 0 0 0 6.2 6.2l1.6-2 4.6 1.5v3c0 1.2-1 2.1-2.200 2.100C10.300 19.500 4.500 13.700 4.500 4.700c0-1.200.9-2.200 2.100-2.200z" fill="currentColor"/></svg>
+    <span>Call</span>
+  </a>
+  <a class="primary" href="#reserve">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M7 2v3M17 2v3M3.500 9h17M5 4.500h14A1.500 1.500 0 0 1 20.500 6v13A1.500 1.500 0 0 1 19 20.500H5A1.500 1.500 0 0 1 3.500 19V6A1.500 1.500 0 0 1 5 4.500z" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/></svg>
+    <span>Reserve</span>
+  </a>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Sayat+Nova+157+East+Ohio+Street+Chicago+IL+60611" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 21.500s7-6.300 7-11.500a7 7 0 1 0-14 0c0 5.200 7 11.500 7 11.500z" fill="none" stroke="currentColor" stroke-width="1.800"/><circle cx="12" cy="10" r="2.500" fill="currentColor"/></svg>
+    <span>Directions</span>
+  </a>
+</nav>
+
+<!-- ================= ABOUT THIS CONCEPT (remove at launch) ================= -->
+<dialog class="about" id="about" aria-labelledby="about-title">
+  <div class="about-head">
+    <h2 id="about-title">About this concept</h2>
+    <button type="button" class="about-close" id="about-close" aria-label="Close">Close</button>
+  </div>
+  <div class="tabs" role="tablist" aria-label="About this concept">
+    <button type="button" role="tab" class="tab" id="tab-today" aria-controls="panel-today" aria-selected="true">Today</button>
+    <button type="button" role="tab" class="tab" id="tab-changed" aria-controls="panel-changed" aria-selected="false" tabindex="-1">What changed</button>
+    <button type="button" role="tab" class="tab" id="tab-plan" aria-controls="panel-plan" aria-selected="false" tabindex="-1">Plan</button>
+    <button type="button" role="tab" class="tab" id="tab-questions" aria-controls="panel-questions" aria-selected="false" tabindex="-1">Questions</button>
+  </div>
+
+  <div class="tabpanel" role="tabpanel" id="panel-today" aria-labelledby="tab-today" tabindex="0">
+    <p>The current site, sayatnovachicago.com, has a lot going for it: strong food photography and a clear voice. This is what a visitor meets today, read on December 1, 2026 at phone and laptop width.</p>
+    <h3>Where reservations get lost</h3>
+    <p>Reserve a table on the home page leads to a page with one line of text: "If prompt to book a reservation does not appear, please refresh your page." In tests for this concept the Book now button did not appear on the first load, at phone or laptop width. It appeared after a refresh. A first-time guest who does not refresh has no way to book from the site.</p>
+    <div class="befores">
+      <figure>
+        <img src="img/before-reserve-first-load.webp" width="520" height="427" loading="lazy" alt="Screenshot of the current reservations page on a phone on first load. Under the photo it shows the refresh message and no booking button.">
+        <figcaption>First load. No button.</figcaption>
+      </figure>
+      <figure>
+        <img src="img/before-reserve-after-refresh.webp" width="520" height="427" loading="lazy" alt="Screenshot of the same page after a refresh. A blue Book now button from Tock appears under the message.">
+        <figcaption>After a refresh. Book now appears.</figcaption>
+      </figure>
+    </div>
+    <h3>The rest of the read</h3>
+    <ul>
+      <li><b>Platform.</b> WordPress with the Rosa theme. The footer reads 2024. Most food photos were uploaded in 2014 and 2016, the dining room gallery in 2024.</li>
+      <li><b>Booking.</b> Tock. It works well once you reach it.</li>
+      <li><b>Menu.</b> One link to a two-page PDF. No dish or price is on the site as text, so phones have to zoom and Google has nothing to read. The PDF is marked "Menu updated 9/28/22".</li>
+      <li><b>Ordering.</b> Order Online in the navigation opens Grubhub. The Order Online page itself is empty.</li>
+      <li><b>Left in the code.</b> A 2020 notice about pickup and delivery "during the recent Illinois closures" is hidden from visitors but still in the code of every page. Search engines and AI assistants read it first.</li>
+      <li><b>Missing.</b> No page description for Google. Hours sit only in the footer. The lounge and private event space appears only as a gallery heading. The page asks phones to switch off pinch zoom.</li>
+    </ul>
+  </div>
+
+  <div class="tabpanel" role="tabpanel" id="panel-changed" aria-labelledby="tab-changed" tabindex="0" hidden>
+    <ul>
+      <li><b>Reserve from the first screen.</b> Party, date and time are picked here. Tock then opens with all three filled in. Tock stays the booking system. Closed days and parties over 11 are caught before the guest leaves.</li>
+      <li><b>The whole menu as text.</b> Every dish and price from the PDF, with vegetarian and spicy filters. Readable on a phone, and readable by Google.</li>
+      <li><b>Open or closed, right away.</b> The header works out the answer from the time in Chicago.</li>
+      <li><b>A page for private events and catering.</b> The lounge and catering get a request form instead of a gallery heading and a footer link.</li>
+      <li><b>One tap on a phone.</b> Call, Reserve and Directions stay at the bottom of the screen.</li>
+      <li><b>Takeout said plainly.</b> Pickup and delivery are on Grubhub, with one clear link.</li>
+    </ul>
+    <h3>What is real and what is a demo</h3>
+    <ul>
+      <li><b>Real:</b> the Tock link, the Grubhub link, the map link, the phone number, the hours and the menu.</li>
+      <li><b>Demo:</b> the two forms. They save to a <a class="link" href="#admin">demo staff inbox</a> in this browser. Nothing is sent.</li>
+      <li><b>Not built on purpose:</b> live table availability, payments and logins. Tock keeps doing that work.</li>
+    </ul>
+  </div>
+
+  <div class="tabpanel" role="tabpanel" id="panel-plan" aria-labelledby="tab-plan" tabindex="0" hidden>
+    <ol>
+      <li><b>Fifteen minutes in person.</b> We go through this on your phone and you tell me what is wrong.</li>
+      <li><b>You send the facts.</b> The current menu and prices, holiday hours, event details, and the photos you own.</li>
+      <li><b>I rebuild with your corrections.</b> The two forms get a real staff inbox behind a login. Tock and Grubhub stay exactly as they are.</li>
+      <li><b>You review on a private link.</b> Nothing goes public until you say so.</li>
+      <li><b>Launch.</b> sayatnovachicago.com points at the new site, old addresses redirect, and the concept labels come off.</li>
+    </ol>
+    <div class="proposal">
+      <h3>Jason's proposal, open to adjust</h3>
+      <p>One flat fee for the build and the launch. Part of it can be paid as dining credit if you prefer. After launch, an optional small monthly fee covers hosting, menu changes and holiday hours, and you can cancel it any time. No percentage of sales and no contract term.</p>
+    </div>
+  </div>
+
+  <div class="tabpanel" role="tabpanel" id="panel-questions" aria-labelledby="tab-questions" tabindex="0" hidden>
+    <ol>
+      <li>Is the posted dinner menu current? It is marked 9/28/22. Which prices have changed?</li>
+      <li>I kept every dish name spelled as printed. Should any change?</li>
+      <li>How many guests fit in the lounge and private event space, and is there a minimum?</li>
+      <li>How do parties of 12 or more book today? By phone?</li>
+      <li>What does catering look like: pickup, delivery, or on site?</li>
+      <li>Is Grubhub the only way to order takeout now? Do you take pickup orders by phone?</li>
+      <li>Do you sell gift cards?</li>
+      <li>When do you close for holidays?</li>
+      <li>The site credits Regan Baroni for photography. Can those photos and the 2024 room photos be reused?</li>
+      <li>Is there a story behind the name that you would like told on the Story page?</li>
+      <li>Who holds the logins for the domain and for WordPress?</li>
+    </ol>
+  </div>
+</dialog>
+
+<script src="js/site.js" defer></script>
+</body>
+</html>
